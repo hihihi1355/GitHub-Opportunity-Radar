@@ -1,0 +1,1 @@
+"""GitHub Opportunity Radar MVP."""

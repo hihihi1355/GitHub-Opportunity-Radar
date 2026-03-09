@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database and runtime artifacts
+data/radar.db
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
